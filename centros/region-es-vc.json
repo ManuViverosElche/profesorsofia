@@ -1,0 +1,31 @@
+{
+ "id": "es-vc",
+ "nombre": "Comunitat Valenciana",
+ "fuente": "Generalitat Valenciana · Datos abiertos · Centros docentes de la Comunitat Valenciana",
+ "url": "https://dadesobertes.gva.es/es/dataset/edu-centros",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-12-20",
+ "provincias": [
+  {
+   "id": "03",
+   "nombre": "Alicante / Alacant",
+   "archivo": "es-vc-03.json",
+   "centros": 525,
+   "localidades": 149
+  },
+  {
+   "id": "12",
+   "nombre": "Castellón / Castelló",
+   "archivo": "es-vc-12.json",
+   "centros": 196,
+   "localidades": 69
+  },
+  {
+   "id": "46",
+   "nombre": "Valencia / València",
+   "archivo": "es-vc-46.json",
+   "centros": 761,
+   "localidades": 223
+  }
+ ]
+}

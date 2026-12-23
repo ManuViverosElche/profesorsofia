@@ -1,0 +1,25 @@
+{
+ "id": "es-ex",
+ "nombre": "Extremadura",
+ "fuente": "Junta de Extremadura · Centros educativos en Extremadura",
+ "url": "https://datos.gob.es/es/catalogo/a11002926-centros-educativos-en-extremadura",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-12-23",
+ "nota": "Extremadura publica su listado sin distinguir concertados de privados: todos los centros privados aparecen como «Privado».",
+ "provincias": [
+  {
+   "id": "06",
+   "nombre": "Badajoz",
+   "archivo": "es-ex-06.json",
+   "centros": 274,
+   "localidades": 171
+  },
+  {
+   "id": "10",
+   "nombre": "Cáceres",
+   "archivo": "es-ex-10.json",
+   "centros": 191,
+   "localidades": 136
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "es-cl",
+ "nombre": "Castilla y León",
+ "fuente": "Junta de Castilla y León · Datos abiertos · Directorio de Centros Docentes",
+ "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/information/",
+ "licencia": "CC BY 4.0 ES",
+ "fecha": "2026-12-22",
+ "provincias": [
+  {
+   "id": "05",
+   "nombre": "Ávila",
+   "archivo": "es-cl-05.json",
+   "centros": 63,
+   "localidades": 42
+  },
+  {
+   "id": "09",
+   "nombre": "Burgos",
+   "archivo": "es-cl-09.json",
+   "centros": 106,
+   "localidades": 45
+  },
+  {
+   "id": "24",
+   "nombre": "León",
+   "archivo": "es-cl-24.json",
+   "centros": 153,
+   "localidades": 75
+  },
+  {
+   "id": "34",
+   "nombre": "Palencia",
+   "archivo": "es-cl-34.json",
+   "centros": 60,
+   "localidades": 30
+  },
+  {
+   "id": "37",
+   "nombre": "Salamanca",
+   "archivo": "es-cl-37.json",
+   "centros": 131,
+   "localidades": 65
+  },
+  {
+   "id": "40",
+   "nombre": "Segovia",
+   "archivo": "es-cl-40.json",
+   "centros": 53,
+   "localidades": 33
+  },
+  {
+   "id": "42",
+   "nombre": "Soria",
+   "archivo": "es-cl-42.json",
+   "centros": 30,
+   "localidades": 20
+  },
+  {
+   "id": "47",
+   "nombre": "Valladolid",
+   "archivo": "es-cl-47.json",
+   "centros": 160,
+   "localidades": 55
+  },
+  {
+   "id": "49",
+   "nombre": "Zamora",
+   "archivo": "es-cl-49.json",
+   "centros": 77,
+   "localidades": 45
+  }
+ ]
+}

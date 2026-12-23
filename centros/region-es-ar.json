@@ -1,0 +1,31 @@
+{
+ "id": "es-ar",
+ "nombre": "Aragón",
+ "fuente": "Gobierno de Aragón · Aragón Open Data · Educación y Cultura: información geográfica (Centros Educativos)",
+ "url": "https://opendata.aragon.es/datos/catalogo/dataset/educacion-y-cultura",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-03-17",
+ "provincias": [
+  {
+   "id": "22",
+   "nombre": "Huesca",
+   "archivo": "es-ar-22.json",
+   "centros": 86,
+   "localidades": 56
+  },
+  {
+   "id": "44",
+   "nombre": "Teruel",
+   "archivo": "es-ar-44.json",
+   "centros": 58,
+   "localidades": 43
+  },
+  {
+   "id": "50",
+   "nombre": "Zaragoza",
+   "archivo": "es-ar-50.json",
+   "centros": 273,
+   "localidades": 100
+  }
+ ]
+}

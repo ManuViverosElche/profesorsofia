@@ -1,0 +1,35 @@
+name: Actualizar catálogo de colegios
+
+# Vuelve a leer los datos abiertos oficiales de cada comunidad el día 1 de cada mes y, si algo cambió, actualiza la web.
+# Así el catálogo se renueva solo (incluido cada septiembre, con el curso nuevo). También se puede lanzar a mano.
+on:
+  schedule:
+    - cron: '23 5 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Regenerar catálogo (si una comunidad falla se conserva su versión anterior)
+        run: CENTROS_SALIDA=centros node generador-centros/todo.mjs
+      - name: Anotar la comprobación y subir cambios
+        run: |
+          date -u +"%Y-%m-%d" > centros/ultima-comprobacion.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A centros
+          git commit -m "Catálogo de colegios: comprobación $(date -u +%Y-%m-%d)" || echo "sin cambios"
+          git push
+      - name: Mantener activo el calendario (GitHub desactiva los programados tras 60 días sin actividad)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable actualizar-centros.yml || true

@@ -1,0 +1,24 @@
+{
+ "id": "es-cn",
+ "nombre": "Canarias",
+ "fuente": "Gobierno de Canarias · Canarias Datos Abiertos · Centros educativos de Canarias",
+ "url": "https://datos.canarias.es/catalogos/general/dataset/centros-educativos-de-canarias",
+ "licencia": "Aviso Legal del Gobierno de Canarias (reutilización con cita de la fuente)",
+ "fecha": "2026-11-09",
+ "provincias": [
+  {
+   "id": "35",
+   "nombre": "Las Palmas",
+   "archivo": "es-cn-35.json",
+   "centros": 360,
+   "localidades": 34
+  },
+  {
+   "id": "38",
+   "nombre": "Santa Cruz de Tenerife",
+   "archivo": "es-cn-38.json",
+   "centros": 343,
+   "localidades": 54
+  }
+ ]
+}

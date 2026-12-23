@@ -1,0 +1,66 @@
+{
+ "id": "es-an",
+ "nombre": "Andalucía",
+ "fuente": "Junta de Andalucía · Datos abiertos · Directorio de centros docentes no universitarios de Andalucía",
+ "url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/directorio-de-centros-docentes-de-andalucia",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-02-05",
+ "provincias": [
+  {
+   "id": "04",
+   "nombre": "Almería",
+   "archivo": "es-an-04.json",
+   "centros": 233,
+   "localidades": 66
+  },
+  {
+   "id": "11",
+   "nombre": "Cádiz",
+   "archivo": "es-an-11.json",
+   "centros": 372,
+   "localidades": 45
+  },
+  {
+   "id": "14",
+   "nombre": "Córdoba",
+   "archivo": "es-an-14.json",
+   "centros": 270,
+   "localidades": 74
+  },
+  {
+   "id": "18",
+   "nombre": "Granada",
+   "archivo": "es-an-18.json",
+   "centros": 332,
+   "localidades": 137
+  },
+  {
+   "id": "21",
+   "nombre": "Huelva",
+   "archivo": "es-an-21.json",
+   "centros": 166,
+   "localidades": 66
+  },
+  {
+   "id": "23",
+   "nombre": "Jaén",
+   "archivo": "es-an-23.json",
+   "centros": 231,
+   "localidades": 92
+  },
+  {
+   "id": "29",
+   "nombre": "Málaga",
+   "archivo": "es-an-29.json",
+   "centros": 430,
+   "localidades": 86
+  },
+  {
+   "id": "41",
+   "nombre": "Sevilla",
+   "archivo": "es-an-41.json",
+   "centros": 540,
+   "localidades": 105
+  }
+ ]
+}

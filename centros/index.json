@@ -1,0 +1,448 @@
+{
+ "regiones": [
+  {
+   "id": "es-an",
+   "nombre": "Andalucía",
+   "fuente": "Junta de Andalucía · Datos abiertos · Directorio de centros docentes no universitarios de Andalucía",
+   "url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/directorio-de-centros-docentes-de-andalucia",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-02-05",
+   "provincias": [
+    {
+     "id": "04",
+     "nombre": "Almería",
+     "archivo": "es-an-04.json",
+     "centros": 233,
+     "localidades": 66
+    },
+    {
+     "id": "11",
+     "nombre": "Cádiz",
+     "archivo": "es-an-11.json",
+     "centros": 372,
+     "localidades": 45
+    },
+    {
+     "id": "14",
+     "nombre": "Córdoba",
+     "archivo": "es-an-14.json",
+     "centros": 270,
+     "localidades": 74
+    },
+    {
+     "id": "18",
+     "nombre": "Granada",
+     "archivo": "es-an-18.json",
+     "centros": 332,
+     "localidades": 137
+    },
+    {
+     "id": "21",
+     "nombre": "Huelva",
+     "archivo": "es-an-21.json",
+     "centros": 166,
+     "localidades": 66
+    },
+    {
+     "id": "23",
+     "nombre": "Jaén",
+     "archivo": "es-an-23.json",
+     "centros": 231,
+     "localidades": 92
+    },
+    {
+     "id": "29",
+     "nombre": "Málaga",
+     "archivo": "es-an-29.json",
+     "centros": 430,
+     "localidades": 86
+    },
+    {
+     "id": "41",
+     "nombre": "Sevilla",
+     "archivo": "es-an-41.json",
+     "centros": 540,
+     "localidades": 105
+    }
+   ]
+  },
+  {
+   "id": "es-ar",
+   "nombre": "Aragón",
+   "fuente": "Gobierno de Aragón · Aragón Open Data · Educación y Cultura: información geográfica (Centros Educativos)",
+   "url": "https://opendata.aragon.es/datos/catalogo/dataset/educacion-y-cultura",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-03-17",
+   "provincias": [
+    {
+     "id": "22",
+     "nombre": "Huesca",
+     "archivo": "es-ar-22.json",
+     "centros": 86,
+     "localidades": 56
+    },
+    {
+     "id": "44",
+     "nombre": "Teruel",
+     "archivo": "es-ar-44.json",
+     "centros": 58,
+     "localidades": 43
+    },
+    {
+     "id": "50",
+     "nombre": "Zaragoza",
+     "archivo": "es-ar-50.json",
+     "centros": 273,
+     "localidades": 100
+    }
+   ]
+  },
+  {
+   "id": "es-cn",
+   "nombre": "Canarias",
+   "fuente": "Gobierno de Canarias · Canarias Datos Abiertos · Centros educativos de Canarias",
+   "url": "https://datos.canarias.es/catalogos/general/dataset/centros-educativos-de-canarias",
+   "licencia": "Aviso Legal del Gobierno de Canarias (reutilización con cita de la fuente)",
+   "fecha": "2026-11-09",
+   "provincias": [
+    {
+     "id": "35",
+     "nombre": "Las Palmas",
+     "archivo": "es-cn-35.json",
+     "centros": 360,
+     "localidades": 34
+    },
+    {
+     "id": "38",
+     "nombre": "Santa Cruz de Tenerife",
+     "archivo": "es-cn-38.json",
+     "centros": 343,
+     "localidades": 54
+    }
+   ]
+  },
+  {
+   "id": "es-cl",
+   "nombre": "Castilla y León",
+   "fuente": "Junta de Castilla y León · Datos abiertos · Directorio de Centros Docentes",
+   "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/directorio-de-centros-docentes/information/",
+   "licencia": "CC BY 4.0 ES",
+   "fecha": "2026-12-22",
+   "provincias": [
+    {
+     "id": "05",
+     "nombre": "Ávila",
+     "archivo": "es-cl-05.json",
+     "centros": 63,
+     "localidades": 42
+    },
+    {
+     "id": "09",
+     "nombre": "Burgos",
+     "archivo": "es-cl-09.json",
+     "centros": 106,
+     "localidades": 45
+    },
+    {
+     "id": "24",
+     "nombre": "León",
+     "archivo": "es-cl-24.json",
+     "centros": 153,
+     "localidades": 75
+    },
+    {
+     "id": "34",
+     "nombre": "Palencia",
+     "archivo": "es-cl-34.json",
+     "centros": 60,
+     "localidades": 30
+    },
+    {
+     "id": "37",
+     "nombre": "Salamanca",
+     "archivo": "es-cl-37.json",
+     "centros": 131,
+     "localidades": 65
+    },
+    {
+     "id": "40",
+     "nombre": "Segovia",
+     "archivo": "es-cl-40.json",
+     "centros": 53,
+     "localidades": 33
+    },
+    {
+     "id": "42",
+     "nombre": "Soria",
+     "archivo": "es-cl-42.json",
+     "centros": 30,
+     "localidades": 20
+    },
+    {
+     "id": "47",
+     "nombre": "Valladolid",
+     "archivo": "es-cl-47.json",
+     "centros": 160,
+     "localidades": 55
+    },
+    {
+     "id": "49",
+     "nombre": "Zamora",
+     "archivo": "es-cl-49.json",
+     "centros": 77,
+     "localidades": 45
+    }
+   ]
+  },
+  {
+   "id": "es-ct",
+   "nombre": "Catalunya",
+   "fuente": "Generalitat de Catalunya · Departament d'Educació i Formació Professional · Directori de centres docents (y Concerts educatius)",
+   "url": "https://analisi.transparenciacatalunya.cat/d/kvmv-ahh4",
+   "licencia": "Llicència oberta d'ús d'informació - Catalunya",
+   "fecha": "2026-10-09",
+   "curso": "2026/2027",
+   "provincias": [
+    {
+     "id": "08",
+     "nombre": "Barcelona",
+     "archivo": "es-ct-08.json",
+     "centros": 1579,
+     "localidades": 265
+    },
+    {
+     "id": "17",
+     "nombre": "Girona",
+     "archivo": "es-ct-17.json",
+     "centros": 295,
+     "localidades": 150
+    },
+    {
+     "id": "25",
+     "nombre": "Lleida",
+     "archivo": "es-ct-25.json",
+     "centros": 244,
+     "localidades": 158
+    },
+    {
+     "id": "43",
+     "nombre": "Tarragona",
+     "archivo": "es-ct-43.json",
+     "centros": 311,
+     "localidades": 153
+    }
+   ]
+  },
+  {
+   "id": "es-md",
+   "nombre": "Comunidad de Madrid",
+   "fuente": "Comunidad de Madrid · Portal de datos abiertos · Centros educativos de la comunidad de Madrid",
+   "url": "https://datos.comunidad.madrid/dataset/centros_educativos",
+   "licencia": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "fecha": "2026-05-05",
+   "provincias": [
+    {
+     "id": "28",
+     "nombre": "Madrid",
+     "archivo": "es-md-28.json",
+     "centros": 1480,
+     "localidades": 136
+    }
+   ]
+  },
+  {
+   "id": "es-vc",
+   "nombre": "Comunitat Valenciana",
+   "fuente": "Generalitat Valenciana · Datos abiertos · Centros docentes de la Comunitat Valenciana",
+   "url": "https://dadesobertes.gva.es/es/dataset/edu-centros",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-12-20",
+   "provincias": [
+    {
+     "id": "03",
+     "nombre": "Alicante / Alacant",
+     "archivo": "es-vc-03.json",
+     "centros": 525,
+     "localidades": 149
+    },
+    {
+     "id": "12",
+     "nombre": "Castellón / Castelló",
+     "archivo": "es-vc-12.json",
+     "centros": 196,
+     "localidades": 69
+    },
+    {
+     "id": "46",
+     "nombre": "Valencia / València",
+     "archivo": "es-vc-46.json",
+     "centros": 761,
+     "localidades": 223
+    }
+   ]
+  },
+  {
+   "id": "es-pv",
+   "nombre": "Euskadi",
+   "fuente": "Gobierno Vasco · Open Data Euskadi · Centros docentes no universitarios de Euskadi (+ Modelos lingüísticos, para los niveles)",
+   "url": "https://opendata.euskadi.eus/catalogo/-/centros-docentes-no-universitarios-euskadi/",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-12-21",
+   "nota": "La fuente no distingue concertado de privado: toda la red privada figura como «privado».",
+   "provincias": [
+    {
+     "id": "01",
+     "nombre": "Araba/Álava",
+     "archivo": "es-pv-01.json",
+     "centros": 86,
+     "localidades": 27
+    },
+    {
+     "id": "48",
+     "nombre": "Bizkaia",
+     "archivo": "es-pv-48.json",
+     "centros": 260,
+     "localidades": 82
+    },
+    {
+     "id": "20",
+     "nombre": "Gipuzkoa",
+     "archivo": "es-pv-20.json",
+     "centros": 186,
+     "localidades": 74
+    }
+   ]
+  },
+  {
+   "id": "es-ex",
+   "nombre": "Extremadura",
+   "fuente": "Junta de Extremadura · Centros educativos en Extremadura",
+   "url": "https://datos.gob.es/es/catalogo/a11002926-centros-educativos-en-extremadura",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-12-23",
+   "nota": "Extremadura publica su listado sin distinguir concertados de privados: todos los centros privados aparecen como «Privado».",
+   "provincias": [
+    {
+     "id": "06",
+     "nombre": "Badajoz",
+     "archivo": "es-ex-06.json",
+     "centros": 274,
+     "localidades": 171
+    },
+    {
+     "id": "10",
+     "nombre": "Cáceres",
+     "archivo": "es-ex-10.json",
+     "centros": 191,
+     "localidades": 136
+    }
+   ]
+  },
+  {
+   "id": "es-ga",
+   "nombre": "Galicia",
+   "fuente": "Xunta de Galicia · Portal de datos abertos · Centros educativos de Galicia (Consellería de Educación, Ciencia, Universidades e Formación Profesional)",
+   "url": "https://abertos.xunta.gal/catalogo/ensino-formacion/-/dataset/0257/centros-educativos-galicia",
+   "licencia": "Creative Commons BY SA 4.0",
+   "fecha": "2026-12-23",
+   "provincias": [
+    {
+     "id": "15",
+     "nombre": "A Coruña",
+     "archivo": "es-ga-15.json",
+     "centros": 333,
+     "localidades": 90
+    },
+    {
+     "id": "27",
+     "nombre": "Lugo",
+     "archivo": "es-ga-27.json",
+     "centros": 119,
+     "localidades": 64
+    },
+    {
+     "id": "32",
+     "nombre": "Ourense",
+     "archivo": "es-ga-32.json",
+     "centros": 113,
+     "localidades": 65
+    },
+    {
+     "id": "36",
+     "nombre": "Pontevedra",
+     "archivo": "es-ga-36.json",
+     "centros": 326,
+     "localidades": 61
+    }
+   ]
+  },
+  {
+   "id": "es-ib",
+   "nombre": "Illes Balears",
+   "fuente": "Govern de les Illes Balears · Dades Obertes · Directori de centres educatius de les Illes Balears",
+   "url": "https://intranet.caib.es/opendatacataleg/dataset/e72cb8c4-c7a4-4da1-b9dc-db6a14830db0",
+   "licencia": "Creative Commons Attribution (CC BY)",
+   "fecha": "2026-12-07",
+   "provincias": [
+    {
+     "id": "07",
+     "nombre": "Illes Balears",
+     "archivo": "es-ib-07.json",
+     "centros": 353,
+     "localidades": 66
+    }
+   ]
+  },
+  {
+   "id": "es-ri",
+   "nombre": "La Rioja",
+   "fuente": "Gobierno de La Rioja · Open Data La Rioja / IDErioja · Centros educativos (WFS iderioja:centros_educativos)",
+   "url": "https://web.larioja.org/dato-abierto/datoabierto?n=opd-995",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-12-22",
+   "provincias": [
+    {
+     "id": "26",
+     "nombre": "La Rioja",
+     "archivo": "es-ri-26.json",
+     "centros": 88,
+     "localidades": 34
+    }
+   ]
+  },
+  {
+   "id": "es-nc",
+   "nombre": "Navarra",
+   "fuente": "Gobierno de Navarra · Datos abiertos · Centros educativos (Centros educativos para el curso 2026-2027)",
+   "url": "https://datosabiertos.navarra.es/es/dataset/centros-educativos",
+   "licencia": "CC BY 4.0",
+   "fecha": "2026-09-16",
+   "provincias": [
+    {
+     "id": "31",
+     "nombre": "Navarra",
+     "archivo": "es-nc-31.json",
+     "centros": 221,
+     "localidades": 133
+    }
+   ]
+  },
+  {
+   "id": "es-mc",
+   "nombre": "Región de Murcia",
+   "fuente": "Comunidad Autónoma de la Región de Murcia · Datos Abiertos · Sedes de los Centros Educativos de la Región de Murcia",
+   "url": "https://datosabiertos.regiondemurcia.es/catalogo/dataset/sedes-de-los-centros-educativos-de-la-region-de-murcia",
+   "licencia": "Aviso legal de Datos Abiertos en la Región de Murcia (reutilización con cita de la fuente)",
+   "fecha": "2026-11-01",
+   "provincias": [
+    {
+     "id": "30",
+     "nombre": "Murcia",
+     "archivo": "es-mc-30.json",
+     "centros": 513,
+     "localidades": 45
+    }
+   ]
+  }
+ ]
+}

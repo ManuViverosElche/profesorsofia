@@ -1,0 +1,105 @@
+{
+ "packs": [
+  {
+   "file": "aprobadas.json",
+   "kind": "aprobadas",
+   "id": "aprobadas"
+  },
+  {
+   "file": "banco-edebe-alaia-3.json",
+   "kind": "banco",
+   "id": "banco-edebe-alaia-3",
+   "nombre": "Preguntas para los temas de Edebé Alaia 3º (propias)"
+  },
+  {
+   "file": "banco-ingles-3p.json",
+   "kind": "banco",
+   "id": "banco-ingles-3p",
+   "nombre": "Vocabulario de inglés básico (lista propia)"
+  },
+  {
+   "file": "banco-lengua-3p.json",
+   "kind": "banco",
+   "id": "banco-lengua-3p",
+   "nombre": "Dictados de castellano para 3º (originales)"
+  },
+  {
+   "file": "banco-medio-3p.json",
+   "kind": "banco",
+   "id": "banco-medio-3p",
+   "nombre": "Preguntas de Conocimiento del Medio para 3º (originales)"
+  },
+  {
+   "file": "banco-medio-cv-3p.json",
+   "kind": "banco",
+   "id": "banco-medio-cv-3p",
+   "nombre": "Medio: mi comunidad (C. Valenciana)"
+  },
+  {
+   "file": "banco-valencia-3p.json",
+   "kind": "banco",
+   "id": "banco-valencia-3p",
+   "nombre": "Dictats de valencià per a 3r (originals)"
+  },
+  {
+   "file": "curso-ejemplo-cole-a-3p.json",
+   "kind": "curso",
+   "id": "curso-ejemplo-cole-a-3p",
+   "nombre": "3º Primaria · Colegio A (ejemplo, C. Valenciana)"
+  },
+  {
+   "file": "curso-plantilla-generico-3p.json",
+   "kind": "curso",
+   "id": "curso-plantilla-generico-3p",
+   "nombre": "3º Primaria · Plantilla genérica (solo enseñanzas mínimas estatales)"
+  },
+  {
+   "file": "libros-ejemplo-cole-a.json",
+   "kind": "libros",
+   "id": "libros-ejemplo-cole-a",
+   "nombre": "Libros de ejemplo (colegio A, 3º Primaria, Comunitat Valenciana)"
+  },
+  {
+   "file": "marco-es-estatal-primaria-c2.json",
+   "kind": "marco",
+   "id": "marco-es-estatal-primaria-c2",
+   "nombre": "Enseñanzas mínimas LOMLOE · Primaria · 2º ciclo"
+  },
+  {
+   "file": "marco-es-generico-primaria-c2.json",
+   "kind": "marco",
+   "id": "marco-es-generico-primaria-c2",
+   "nombre": "España (solo enseñanzas mínimas) · Primaria · 2º ciclo (3º-4º)"
+  },
+  {
+   "file": "marco-es-vc-primaria-c2.json",
+   "kind": "marco",
+   "id": "marco-es-vc-primaria-c2",
+   "nombre": "Comunitat Valenciana · Primaria · 2º ciclo (3º-4º)"
+  },
+  {
+   "file": "metodos-comunes.json",
+   "kind": "metodos",
+   "id": "metodos-comunes",
+   "nombre": "Métodos comunes de cálculo mental"
+  },
+  {
+   "file": "skills-edebe-alaia-3.json",
+   "kind": "skills",
+   "id": "skills-edebe-alaia-3",
+   "nombre": "Temas de los libros Edebé Alaia 3º (derivados del índice oficial)"
+  },
+  {
+   "file": "skills-es-primaria-3.json",
+   "kind": "skills",
+   "id": "skills-es-primaria-3",
+   "nombre": "Habilidades base 3º Primaria (neutras de editorial)"
+  },
+  {
+   "file": "textos-originales-3p.json",
+   "kind": "textos",
+   "id": "textos-originales-3p",
+   "nombre": "Textos originales de lectura para 3º (escritos para este proyecto)"
+  }
+ ]
+}

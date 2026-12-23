@@ -1,0 +1,17 @@
+{
+ "id": "es-ri",
+ "nombre": "La Rioja",
+ "fuente": "Gobierno de La Rioja · Open Data La Rioja / IDErioja · Centros educativos (WFS iderioja:centros_educativos)",
+ "url": "https://web.larioja.org/dato-abierto/datoabierto?n=opd-995",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-12-22",
+ "provincias": [
+  {
+   "id": "26",
+   "nombre": "La Rioja",
+   "archivo": "es-ri-26.json",
+   "centros": 88,
+   "localidades": 34
+  }
+ ]
+}

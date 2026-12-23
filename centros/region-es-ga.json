@@ -1,0 +1,38 @@
+{
+ "id": "es-ga",
+ "nombre": "Galicia",
+ "fuente": "Xunta de Galicia · Portal de datos abertos · Centros educativos de Galicia (Consellería de Educación, Ciencia, Universidades e Formación Profesional)",
+ "url": "https://abertos.xunta.gal/catalogo/ensino-formacion/-/dataset/0257/centros-educativos-galicia",
+ "licencia": "Creative Commons BY SA 4.0",
+ "fecha": "2026-12-23",
+ "provincias": [
+  {
+   "id": "15",
+   "nombre": "A Coruña",
+   "archivo": "es-ga-15.json",
+   "centros": 333,
+   "localidades": 90
+  },
+  {
+   "id": "27",
+   "nombre": "Lugo",
+   "archivo": "es-ga-27.json",
+   "centros": 119,
+   "localidades": 64
+  },
+  {
+   "id": "32",
+   "nombre": "Ourense",
+   "archivo": "es-ga-32.json",
+   "centros": 113,
+   "localidades": 65
+  },
+  {
+   "id": "36",
+   "nombre": "Pontevedra",
+   "archivo": "es-ga-36.json",
+   "centros": 326,
+   "localidades": 61
+  }
+ ]
+}

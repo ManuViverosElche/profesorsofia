@@ -1,0 +1,17 @@
+{
+ "id": "es-ib",
+ "nombre": "Illes Balears",
+ "fuente": "Govern de les Illes Balears · Dades Obertes · Directori de centres educatius de les Illes Balears",
+ "url": "https://intranet.caib.es/opendatacataleg/dataset/e72cb8c4-c7a4-4da1-b9dc-db6a14830db0",
+ "licencia": "Creative Commons Attribution (CC BY)",
+ "fecha": "2026-12-07",
+ "provincias": [
+  {
+   "id": "07",
+   "nombre": "Illes Balears",
+   "archivo": "es-ib-07.json",
+   "centros": 353,
+   "localidades": 66
+  }
+ ]
+}

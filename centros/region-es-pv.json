@@ -1,0 +1,32 @@
+{
+ "id": "es-pv",
+ "nombre": "Euskadi",
+ "fuente": "Gobierno Vasco · Open Data Euskadi · Centros docentes no universitarios de Euskadi (+ Modelos lingüísticos, para los niveles)",
+ "url": "https://opendata.euskadi.eus/catalogo/-/centros-docentes-no-universitarios-euskadi/",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-12-21",
+ "nota": "La fuente no distingue concertado de privado: toda la red privada figura como «privado».",
+ "provincias": [
+  {
+   "id": "01",
+   "nombre": "Araba/Álava",
+   "archivo": "es-pv-01.json",
+   "centros": 86,
+   "localidades": 27
+  },
+  {
+   "id": "48",
+   "nombre": "Bizkaia",
+   "archivo": "es-pv-48.json",
+   "centros": 260,
+   "localidades": 82
+  },
+  {
+   "id": "20",
+   "nombre": "Gipuzkoa",
+   "archivo": "es-pv-20.json",
+   "centros": 186,
+   "localidades": 74
+  }
+ ]
+}

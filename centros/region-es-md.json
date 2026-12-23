@@ -1,0 +1,17 @@
+{
+ "id": "es-md",
+ "nombre": "Comunidad de Madrid",
+ "fuente": "Comunidad de Madrid · Portal de datos abiertos · Centros educativos de la comunidad de Madrid",
+ "url": "https://datos.comunidad.madrid/dataset/centros_educativos",
+ "licencia": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+ "fecha": "2026-05-05",
+ "provincias": [
+  {
+   "id": "28",
+   "nombre": "Madrid",
+   "archivo": "es-md-28.json",
+   "centros": 1480,
+   "localidades": 136
+  }
+ ]
+}

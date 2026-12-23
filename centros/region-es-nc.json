@@ -1,0 +1,17 @@
+{
+ "id": "es-nc",
+ "nombre": "Navarra",
+ "fuente": "Gobierno de Navarra · Datos abiertos · Centros educativos (Centros educativos para el curso 2026-2027)",
+ "url": "https://datosabiertos.navarra.es/es/dataset/centros-educativos",
+ "licencia": "CC BY 4.0",
+ "fecha": "2026-09-16",
+ "provincias": [
+  {
+   "id": "31",
+   "nombre": "Navarra",
+   "archivo": "es-nc-31.json",
+   "centros": 221,
+   "localidades": 133
+  }
+ ]
+}

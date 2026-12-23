@@ -1,0 +1,39 @@
+{
+ "id": "es-ct",
+ "nombre": "Catalunya",
+ "fuente": "Generalitat de Catalunya · Departament d'Educació i Formació Professional · Directori de centres docents (y Concerts educatius)",
+ "url": "https://analisi.transparenciacatalunya.cat/d/kvmv-ahh4",
+ "licencia": "Llicència oberta d'ús d'informació - Catalunya",
+ "fecha": "2026-10-09",
+ "curso": "2026/2027",
+ "provincias": [
+  {
+   "id": "08",
+   "nombre": "Barcelona",
+   "archivo": "es-ct-08.json",
+   "centros": 1579,
+   "localidades": 265
+  },
+  {
+   "id": "17",
+   "nombre": "Girona",
+   "archivo": "es-ct-17.json",
+   "centros": 295,
+   "localidades": 150
+  },
+  {
+   "id": "25",
+   "nombre": "Lleida",
+   "archivo": "es-ct-25.json",
+   "centros": 244,
+   "localidades": 158
+  },
+  {
+   "id": "43",
+   "nombre": "Tarragona",
+   "archivo": "es-ct-43.json",
+   "centros": 311,
+   "localidades": 153
+  }
+ ]
+}

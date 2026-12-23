@@ -1,0 +1,17 @@
+{
+ "id": "es-mc",
+ "nombre": "Región de Murcia",
+ "fuente": "Comunidad Autónoma de la Región de Murcia · Datos Abiertos · Sedes de los Centros Educativos de la Región de Murcia",
+ "url": "https://datosabiertos.regiondemurcia.es/catalogo/dataset/sedes-de-los-centros-educativos-de-la-region-de-murcia",
+ "licencia": "Aviso legal de Datos Abiertos en la Región de Murcia (reutilización con cita de la fuente)",
+ "fecha": "2026-11-01",
+ "provincias": [
+  {
+   "id": "30",
+   "nombre": "Murcia",
+   "archivo": "es-mc-30.json",
+   "centros": 513,
+   "localidades": 45
+  }
+ ]
+}
