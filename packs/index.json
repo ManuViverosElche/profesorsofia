@@ -9,7 +9,7 @@
    "file": "banco-edebe-alaia-3.json",
    "kind": "banco",
    "id": "banco-edebe-alaia-3",
-   "nombre": "Preguntas para los temas de Edebé Alaia 3º (propias)"
+   "nombre": "Preguntas por unidad de sus libros (propias)"
   },
   {
    "file": "banco-ingles-3p.json",
@@ -87,7 +87,7 @@
    "file": "skills-edebe-alaia-3.json",
    "kind": "skills",
    "id": "skills-edebe-alaia-3",
-   "nombre": "Temas de los libros Edebé Alaia 3º (derivados del índice oficial)"
+   "nombre": "Temas de sus libros, unidad por unidad (Edebé Alaia 3º)"
   },
   {
    "file": "skills-es-primaria-3.json",
